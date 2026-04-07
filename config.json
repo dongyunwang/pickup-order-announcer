@@ -1,0 +1,20 @@
+{
+  "queue_size": 32,
+  "input": {
+    "numpad_only": true,
+    "accept_main_digits": true,
+    "max_buffer_length": 128,
+    "log_keys": true
+  },
+  "audio": {
+    "ffmpeg_command": "ffmpeg",
+    "ffplay_command": "ffplay",
+    "chime_file": "./audio/ATOS接近音.mp3",
+    "prefix_file": "./audio/prefix.wav",
+    "suffix_file": "./audio/suffix.wav",
+    "numbers_dir": "./audio/numbers",
+    "number_ext": ".wav",
+    "temp_dir": "./tmp",
+    "order_gap_ms": 300
+  }
+}

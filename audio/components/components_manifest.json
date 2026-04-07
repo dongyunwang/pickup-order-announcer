@@ -1,0 +1,15 @@
+{
+  "voice_manifest": "C:\\Users\\23935\\Documents\\Playground\\order-announcer\\tmp\\qwen_voice_manifest.json",
+  "target_model": "qwen3-tts-vc-2026-01-22",
+  "voice": "qwen-tts-vc-sandrone-voice-20260407183531769-571b",
+  "output_root": "C:\\Users\\23935\\Documents\\Playground\\order-announcer\\audio\\components",
+  "results": [
+    {
+      "text": "号",
+      "output_path": "C:\\Users\\23935\\Documents\\Playground\\order-announcer\\audio\\components\\unit.wav",
+      "audio_url": "http://dashscope-result-bj.oss-cn-beijing.aliyuncs.com/prod/qwen3-tts/20260407/1703172883507456/4c7bf733-bc9d-9d96-bb49-8d99cdedb463.wav?Expires=1775646572&OSSAccessKeyId=LTAI5tGzqbGcEmE58b221XQy&Signature=sCrR5jdoxE%2F7GjZ07Z9sJtaQyho%3D",
+      "request_id": "4c7bf733-bc9d-9d96-bb49-8d99cdedb463",
+      "status": "generated"
+    }
+  ]
+}
