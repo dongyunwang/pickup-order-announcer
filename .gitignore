@@ -1,3 +1,4 @@
 order-announcer
 *.exe
 tmp/
+__pycache__/
