@@ -133,6 +133,51 @@ go build -o order-announcer ./cmd/orderannouncer
 
 然后按回车，确认是否正常播报。
 
+## 发布到 GitHub 公共仓库
+
+推荐仓库名：
+
+- `pickup-order-announcer`
+
+说明：
+
+- 这个名字目前看没有占用在你的账号 `dongyunwang` 下
+- 仓库建议直接以当前 `order-announcer` 目录为根目录发布
+
+### 前提
+
+在执行下面命令的那台机器上，必须先完成 GitHub CLI 登录：
+
+```bash
+gh auth login
+gh auth status
+```
+
+### 创建公开仓库并推送
+
+在项目目录内执行：
+
+```bash
+cd order-announcer
+gh repo create pickup-order-announcer --public --source . --remote origin --push
+```
+
+如果仓库已经创建过，只需要补推送：
+
+```bash
+git remote add origin git@github.com:dongyunwang/pickup-order-announcer.git
+git push -u origin main
+```
+
+### 另一台 Codex 应该怎么做
+
+如果另一台电脑上的 Codex 已经能用 GitHub：
+
+1. 打开这个项目目录
+2. 确认 `gh auth status` 正常
+3. 运行上面的 `gh repo create ...` 命令
+4. 成功后再按本文件前面的 macOS 部署步骤执行
+
 ## 重要注意事项
 
 ### 1. 不要在 Windows 上直接交叉编译出最终 mac 产物
